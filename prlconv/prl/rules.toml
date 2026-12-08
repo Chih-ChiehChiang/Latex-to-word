@@ -1,0 +1,26 @@
+# APS sources checked December 2026:
+# https://journals.aps.org/authors/length-guide
+# https://journals.aps.org/prl/authors
+letter_word_limit = 3750
+end_matter_page_limit = 2
+
+single_column_math_words_per_row = 16
+double_column_math_words_per_row = 32
+
+single_column_figure_numerator = 150
+single_column_figure_offset = 20
+double_column_figure_numerator = 300
+double_column_figure_aspect_scale = 0.5
+double_column_figure_offset = 40
+
+single_column_table_base = 13
+single_column_table_words_per_line = 6.5
+double_column_table_base = 26
+double_column_table_words_per_line = 13
+
+# Tool conventions. APS describes 3750 words as about four journal pages.
+inline_math_words_per_expression = 1
+end_matter_words_per_page = 937.5
+
+# TODO(aps-rule): Set a threshold only with a documented APS value or user override.
+# Omit abstract_word_limit to keep the threshold disabled.

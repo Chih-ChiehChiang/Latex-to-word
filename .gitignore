@@ -1,0 +1,15 @@
+/.venv/
+/.pytest_cache/
+/.ruff_cache/
+/dist/
+__pycache__/
+*.py[cod]
+
+/private/
+*_prlconv/
+*.tex
+*.docx
+*.pdf
+!/fixtures/**/*.tex
+!/fixtures/**/*.docx
+!/fixtures/**/*.pdf
