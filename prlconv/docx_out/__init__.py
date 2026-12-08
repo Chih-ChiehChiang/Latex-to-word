@@ -1,0 +1,1 @@
+"""Pandoc-based Word output."""
